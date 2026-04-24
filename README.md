@@ -1,16 +1,19 @@
-# React + Vite
+<img width="1897" height="944" alt="Screenshot 2026-04-24 115845" src="https://github.com/user-attachments/assets/5bd12ac4-d506-4ec9-825c-feaf09610c32" />
+<img width="1898" height="942" alt="Screenshot 2026-04-24 115830" src="https://github.com/user-attachments/assets/19c15c7f-9db8-420c-a188-55493f0bfc6f" />
+A simple and interactive Toggle Switch component built using React. It allows users to switch between ON and OFF states with dynamic styling and clean UI.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Features
+⚛️ Built with React functional components
+🔁 State management using useState
+🎨 Dynamic background color change
+🖱️ Click to toggle functionality
+🧩 Clean and reusable component
+🧠 How It Works
 
-Currently, two official plugins are available:
+The component uses React's useState hook to manage the toggle state:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Initial state is false (OFF)
+Clicking the switch toggles the state
+UI updates instantly:
+Background color changes
+Text updates (On / Off)
